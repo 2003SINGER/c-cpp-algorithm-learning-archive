@@ -1,0 +1,23 @@
+# Build products
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+
+# IDE and editor state
+.idea/
+.vscode/
+*.iml
+
+# OS metadata
+.DS_Store
+Thumbs.db
